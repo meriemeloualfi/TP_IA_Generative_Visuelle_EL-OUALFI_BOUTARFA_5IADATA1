@@ -1,0 +1,1 @@
+# TP_IA_Generative_Visuelle_EL-OUALFI_BOUTARFA_5IADATA1
