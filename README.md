@@ -13,6 +13,7 @@ Travaux pratiques du module **IA générative visuelle** — EMSI, 5ᵉ année I
 | [`tp2/`](tp2) | Auto-encodeurs, VAE, CVAE et PixelCNN | `TP2_AE_VAE_CVAE_PixelCNN.ipynb` |
 | [`tp3/`](tp3) | GAN, espace latent et StyleGAN | `TP3_GAN_Espace_Latent.ipynb`, `TP3_StyleGAN.ipynb` |
 | [`tp4/`](tp4) | Modèles de diffusion (DDPM) | `TP4_DDPM_Diffusion.ipynb` |
+| [`tp5/`](tp5) | DDIM et modèles de diffusion à base de score (score matching, SDE) | `TP5_DDIM_Score_Based.ipynb` |
 
 Chaque dossier contient son propre `README.md` (objectifs, contenu, exécution).
 
