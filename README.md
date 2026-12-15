@@ -14,6 +14,7 @@ Travaux pratiques du module **IA générative visuelle** — EMSI, 5ᵉ année I
 | [`tp3/`](tp3) | GAN, espace latent et StyleGAN | `TP3_GAN_Espace_Latent.ipynb`, `TP3_StyleGAN.ipynb` |
 | [`tp4/`](tp4) | Modèles de diffusion (DDPM) | `TP4_DDPM_Diffusion.ipynb` |
 | [`tp5/`](tp5) | DDIM et modèles de diffusion à base de score (score matching, SDE) | `TP5_DDIM_Score_Based.ipynb` |
+| [`tp6/`](tp6) | Diffusion 3D contre GAN 3D sous contraintes de calcul (voxels, ModelNet10) | `TP6_Diffusion3D_vs_GAN3D.ipynb` |
 
 Chaque dossier contient son propre `README.md` (objectifs, contenu, exécution).
 
@@ -25,6 +26,7 @@ Chaque dossier contient son propre `README.md` (objectifs, contenu, exécution).
 
 ```bash
 pip install torch torchvision numpy scipy scikit-learn matplotlib jupyter
+pip install torch-geometric   # TP6 (ModelNet10)
 ```
 
-Les jeux de données (MNIST, Fashion-MNIST, digits) sont téléchargés automatiquement au premier lancement.
+Les jeux de données (MNIST, Fashion-MNIST, digits, ModelNet10) sont téléchargés automatiquement au premier lancement.
