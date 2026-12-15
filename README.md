@@ -1,1 +1,29 @@
 # TP_IA_Generative_Visuelle_EL-OUALFI_BOUTARFA_5IADATA1
+
+Travaux pratiques du module **IA générative visuelle** — EMSI, 5ᵉ année Ingénierie IA & Data Science (5IADATA1).
+
+**Auteures :** Meriem EL OUALFI et Wafae BOUTARFA  
+**Encadrant :** Pr. Mohammed El Hassouni
+
+## Contenu
+
+| Dossier | Thème | Notebook(s) |
+|---|---|---|
+| [`tp1/`](tp1) | Introduction aux modèles génératifs (probabilistes, gaussiens, autorégressifs) | `TP1_Modeles_Generatifs.ipynb` |
+| [`tp2/`](tp2) | Auto-encodeurs, VAE, CVAE et PixelCNN | `TP2_AE_VAE_CVAE_PixelCNN.ipynb` |
+| [`tp3/`](tp3) | GAN, espace latent et StyleGAN | `TP3_GAN_Espace_Latent.ipynb`, `TP3_StyleGAN.ipynb` |
+| [`tp4/`](tp4) | Modèles de diffusion (DDPM) | `TP4_DDPM_Diffusion.ipynb` |
+
+Chaque dossier contient son propre `README.md` (objectifs, contenu, exécution).
+
+## Environnement
+
+- Python 3.10+
+- PyTorch, torchvision, NumPy, SciPy, scikit-learn, Matplotlib
+- Exécution conseillée sur **Google Colab** avec GPU (*Exécution → Modifier le type d'exécution → GPU*)
+
+```bash
+pip install torch torchvision numpy scipy scikit-learn matplotlib jupyter
+```
+
+Les jeux de données (MNIST, Fashion-MNIST, digits) sont téléchargés automatiquement au premier lancement.
